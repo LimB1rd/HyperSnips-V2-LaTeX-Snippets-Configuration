@@ -14,14 +14,13 @@
 \usepackage{mhchem} %化学式
 \usepackage{siunitx} %国际单位制
 \usepackage{cancel} %删除线
-\usepackage{tipa} %国际音标
-\usepackage[T1]{fontenc} %字体编码
+\usepackage[no-math]{fontspec} %使用Unicode字体，通过TU编码提供\dj
 
 % 微分符号
 \def\d{\dd}
 
 % dbar
-\def\dbar{\dj}
+\newcommand{\dbar}{\text{\dj}}
 
 % 显示样式求和与求积
 \newcommand{\dsum}{\mathop{\sum}\limits}
@@ -36,6 +35,7 @@
 \begin{gather}
     \boxed{
         \text{Hello,\LaTeX.}
-    }
+    }\\
+    \d U = \dbar Q + \dbar W
 \end{gather}
 \end{document}

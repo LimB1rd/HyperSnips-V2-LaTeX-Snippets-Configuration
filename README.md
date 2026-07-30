@@ -90,8 +90,7 @@ HyperSnips 只插入源码，不会自动加载宏包。若要使用本配置的
 \usepackage{mhchem}
 \usepackage{siunitx}
 \usepackage{cancel}
-\usepackage{tipa}
-\usepackage[T1]{fontenc}
+\usepackage[no-math]{fontspec}
 ```
 
 并定义：
@@ -101,7 +100,7 @@ HyperSnips 只插入源码，不会自动加载宏包。若要使用本配置的
 \def\d{\dd}
 
 % dbar
-\def\dbar{\dj}
+\newcommand{\dbar}{\text{\dj}}
 
 % 显示样式求和与求积
 \newcommand{\dsum}{\mathop{\sum}\limits}
@@ -122,8 +121,7 @@ HyperSnips 只插入源码，不会自动加载宏包。若要使用本配置的
 | `mhchem` | 提供化学式与同位素命令 `\ce`。 |
 | `siunitx` | 提供数值与物理单位命令 `\SI`；本配置使用 `unit` 触发。 |
 | `cancel` | 提供选区包装使用的 `\cancel` 和 `\cancelto`。 |
-| `tipa` | 提供 `\dj`，用于自定义 `\dbar`。 |
-| `fontenc` | 启用 T1 字体编码，配合 `tipa` 和 `\dj` 定义 `\dbar`。 |
+| `fontspec` | 使用 Unicode 字体，并通过 TU 编码提供 `\dj`，用于自定义 `\dbar`；`no-math` 避免调整默认数学字体设置，仅支持 XeLaTeX 和 LuaLaTeX。 |
 
 > [!WARNING]
 > 上述定义会覆盖 LaTeX 原有的 `\d` 和 `\i` 命令。
