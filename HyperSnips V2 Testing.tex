@@ -1,0 +1,41 @@
+% HyperSnips V2 Testing Tex File
+
+% !TEX program = xelatex
+
+\documentclass{article}
+
+\usepackage{ctex} %中文支持
+
+\usepackage{amsmath} %数学
+\usepackage{amssymb} %数学符号
+\usepackage{mathrsfs} %数学花体
+\usepackage{esint} %积分符号
+\usepackage{physics} %物理符号
+\usepackage{mhchem} %化学式
+\usepackage{siunitx} %国际单位制
+\usepackage{cancel} %删除线
+\usepackage{tipa} %国际音标
+\usepackage[T1]{fontenc} %字体编码
+
+% 微分符号
+\def\d{\dd}
+
+% dbar
+\def\dbar{\dj}
+
+% 显示样式求和与求积
+\newcommand{\dsum}{\mathop{\sum}\limits}
+\newcommand{\dprod}{\mathop{\prod}\limits}
+
+% 自然常数与虚数单位
+\newcommand{\e}{\mathrm{e}}
+\def\i{\mathrm{i}}
+
+
+\begin{document}
+\begin{gather}
+    \boxed{
+        \text{Hello,\LaTeX.}
+    }
+\end{gather}
+\end{document}

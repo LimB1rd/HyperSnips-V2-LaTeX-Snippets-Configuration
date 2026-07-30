@@ -1,0 +1,1009 @@
+#一 创建环境
+
+snippet beg "Begin environment" A
+\\begin{${1}}
+    ${2}
+\\end{${1}}
+endsnippet
+
+#二 创建数学环境
+
+snippet mk "Math mode" A
+$${1}$${2}
+endsnippet
+
+snippet dmg "Display math" A
+\\begin{gather}
+    ${1}
+\\end{gather}
+endsnippet
+
+snippet dma "Display math" A
+\\begin{align}
+    ${1}
+\\end{align}
+endsnippet
+
+#三 分段与公式框
+
+snippet cases "Cases" mA
+\\begin{cases}
+${1}
+\\end{cases}
+endsnippet
+
+snippet box "Boxed formula" mA
+\\boxed{${1}}${2}
+endsnippet
+
+#四 集合与数集
+
+snippet and "Intersection" m
+\\cap
+endsnippet
+
+snippet or "Union" m
+\\cup
+endsnippet
+
+snippet minus "Set difference" m
+\\setminus
+endsnippet
+
+snippet in "In" m
+\\in
+endsnippet
+
+snippet notin "Not in" m
+\\not\\in
+endsnippet
+
+snippet sub= "Subset equal" mA
+\\subseteq
+endsnippet
+
+snippet sup= "Superset equal" mA
+\\supseteq
+endsnippet
+
+snippet eset "Empty set" mA
+\\emptyset
+endsnippet
+
+snippet set "Set" mA
+\\{ ${1} \\}${2}
+endsnippet
+
+snippet CC "Blackboard C" mA
+\\mathbb{C}
+endsnippet
+
+snippet RR "Blackboard R" mA
+\\mathbb{R}
+endsnippet
+
+snippet ZZ "Blackboard Z" mA
+\\mathbb{Z}
+endsnippet
+
+snippet NN "Blackboard N" mA
+\\mathbb{N}
+endsnippet
+
+#五 大小与等价关系
+
+snippet parallel "Parallel" mA
+\\parallel
+endsnippet
+
+snippet === "Equivalent" mA
+\\equiv
+endsnippet
+
+snippet != "Not equal" mA
+\\neq
+endsnippet
+
+snippet >= "Greater equal" mA
+\\geq
+endsnippet
+
+snippet <= "Less equal" mA
+\\leq
+endsnippet
+
+snippet >> "Much greater" mA
+\\gg
+endsnippet
+
+snippet << "Much less" mA
+\\ll
+endsnippet
+
+snippet similar "Similar" mA
+\\sim
+endsnippet
+
+snippet similar= "Similar equal" mA
+\\simeq
+endsnippet
+
+snippet prop "Proportional" mA
+\\propto
+endsnippet
+
+#六 箭头与逻辑推导
+
+snippet <-> "Left right arrow" mA
+\\leftrightarrow 
+endsnippet
+
+snippet -> "Arrow" mA
+\\to
+endsnippet
+
+snippet to "Arrow (Tab)" m
+\\to
+endsnippet
+
+snippet !> "Mapsto" mA
+\\mapsto
+endsnippet
+
+snippet => "Implies" mA
+\\implies
+endsnippet
+
+snippet =< "Implied by" mA
+\\impliedby
+endsnippet
+
+#七 常用运算符
+
+snippet +- "Plus minus" mA
+\\pm
+endsnippet
+
+snippet -+ "Minus plus" mA
+\\mp
+endsnippet
+
+snippet ... "Dots" mA
+\\dots
+endsnippet
+
+snippet cdot "Center dot" mA
+\\cdot
+endsnippet
+
+snippet times "Times" mA
+\\times
+endsnippet
+
+snippet o+ "Circle plus" mA
+\\oplus 
+endsnippet
+
+snippet ox "Circle times" mA
+\\otimes 
+endsnippet
+
+#八 分数
+
+snippet frac "Fraction" mA
+\\frac{${1}}{${2}}${3}
+endsnippet
+
+snippet dfrac "dFraction" mA
+\\dfrac{${1}}{${2}}${3}
+endsnippet
+
+snippet 1dfrac "1 dFraction" mA
+\\dfrac{1}{${1}}${2}
+endsnippet
+
+#九 幂次与根式
+
+snippet ` \^` "Superscript" mA
+^{${1}}${2}
+endsnippet
+
+snippet ` sr` "Square" mA
+^{2}
+endsnippet
+
+snippet ` cb` "Cube" mA
+^{3}
+endsnippet
+
+snippet ` invs` "Inverse" mA
+^{-1}
+endsnippet
+
+snippet sqrt "Square root" mA
+\\sqrt{${1}}${2}
+endsnippet
+
+snippet nrt "Root" mA
+\\sqrt[${1}]{${2}}${3}
+endsnippet
+
+#十 特殊函数
+
+snippet `(^|[^A-Za-z\\])sin ` "Sine" mA
+``rv = m[1]``\\sin{${1}}${2}
+endsnippet
+
+snippet `(^|[^A-Za-z\\])cos ` "Cosine" mA
+``rv = m[1]``\\cos{${1}}${2}
+endsnippet
+
+snippet `(^|[^A-Za-z\\])tan ` "Tangent" mA
+``rv = m[1]``\\tan{${1}}${2}
+endsnippet
+
+snippet `(^|[^A-Za-z\\])cot ` "Cotangent" mA
+``rv = m[1]``\\cot{${1}}${2}
+endsnippet
+
+snippet sinh "Hyperbolic sine" mA
+\\sinh{${1}}${2}
+endsnippet
+
+snippet cosh "Hyperbolic cosine" mA
+\\cosh{${1}}${2}
+endsnippet
+
+snippet tanh "Hyperbolic tangent" mA
+\\tanh{${1}}${2}
+endsnippet
+
+snippet coth "Hyperbolic cotangent" mA
+\\coth{${1}}${2}
+endsnippet
+
+snippet arcsin "Arcsine" mA
+\\arcsin{${1}}${2}
+endsnippet
+
+snippet arccos "Arccosine" mA
+\\arccos{${1}}${2}
+endsnippet
+
+snippet arctan "Arctangent" mA
+\\arctan{${1}}${2}
+endsnippet
+
+snippet csc "Cosecant" mA
+\\csc{${1}}${2}
+endsnippet
+
+snippet sec "Secant" mA
+\\sec{${1}}${2}
+endsnippet
+
+snippet log "Log" mA
+\\log_{${1}}{${2}} ${3}
+endsnippet
+
+snippet ln "Log" mA
+\\ln{${1}}${2}
+endsnippet
+
+snippet lg "Log 10" mA
+\\lg{${1}}${2}
+endsnippet
+
+snippet exp "exp" mA
+\\e^{${1}}${2}
+endsnippet
+
+snippet Exp "Exp" mA
+\\exp(${1})${2}
+endsnippet
+
+snippet `\\(arcsin|sin|arccos|cos|arctan|tan|csc|sec|cot)([A-Za-gi-z])` mA
+\\``rv = m[1]`` ``rv = m[2]``
+endsnippet
+
+snippet `\\(sinh|cosh|tanh|coth)([A-Za-z])` mA
+\\``rv = m[1]`` ``rv = m[2]``
+endsnippet
+
+#十一 求和与求积
+
+snippet sum "Sum" mA
+\\sum
+endsnippet
+
+snippet dsum "Display sum" mA
+\\dsum
+endsnippet
+
+snippet prod "Product" mA
+\\prod
+endsnippet
+
+snippet dprod "Display product" mA
+\\dprod
+endsnippet
+
+snippet \sum m
+\\sum_{${1:i}=${2:1}}^{${3:N}} ${4}
+endsnippet
+
+snippet \dsum m
+\\dsum_{${1:i}=${2:1}}^{${3:N}} ${4}
+endsnippet
+
+snippet \prod m
+\\prod_{${1:i}=${2:1}}^{${3:N}} ${4}
+endsnippet
+
+snippet \dprod m
+\\dprod_{${1:i}=${2:1}}^{${3:N}} ${4}
+endsnippet
+
+#十二 极限
+
+snippet infty "Infinity" mA
+\\infty
+endsnippet
+
+snippet lim "Limit" mA
+\\lim
+endsnippet
+
+snippet \lim mA
+\\lim_{ ${1:n} \\to ${2:\\infty} } ${3}
+endsnippet
+
+#十三 导数与微分算子
+
+snippet d/d "d/d" mA
+\\dfrac{\\d${1}}{\\d${2}}${3}
+endsnippet
+
+snippet pard "Partial derivative" mA
+\\dfrac{\\partial${1}}{\\partial${2}}${3}
+endsnippet
+
+snippet nabla "Nabla" mA
+\\nabla
+endsnippet
+
+snippet del "Del" mA
+\\nabla
+endsnippet
+
+#十四 积分
+
+snippet int "Integral" mA
+\\int ${1} \\, \\d ${2}
+endsnippet
+
+snippet dint "Definite integral" mA
+\\int_{${1}}^{${2}} ${3} \\, \\d ${4}
+endsnippet
+
+snippet oint "Contour integral" mA
+\\oint
+endsnippet
+
+snippet oiint "Closed surface integral" mA
+\\oiint
+endsnippet
+
+snippet iint "Double integral" mA
+\\iint
+endsnippet
+
+snippet iiint "Triple integral" mA
+\\iiint
+endsnippet
+
+snippet 0infint "Integral from 0 to infty" mA
+\\int_{0}^{\\infty} ${1} \\, \\d ${2}
+endsnippet
+
+snippet infint "Integral from -infty to infty" mA
+\\int_{-\\infty}^{\\infty} ${1} \\, \\d ${2}
+endsnippet
+
+#十五 希腊字母
+
+# 15.1 小写字母（按希腊字母表排列）
+
+snippet @a "Alpha" mA
+\\alpha
+endsnippet
+
+snippet @b "Beta" mA
+\\beta
+endsnippet
+
+snippet @g "Gamma" mA
+\\gamma
+endsnippet
+
+snippet @d "Delta" mA
+\\delta
+endsnippet
+
+snippet @e "Epsilon" mA
+\\epsilon
+endsnippet
+
+snippet @z "Zeta" mA
+\\zeta
+endsnippet
+
+snippet @h "Eta" mA
+\\eta
+endsnippet
+
+snippet @th "Theta" mA
+\\theta
+endsnippet
+
+snippet @i "Iota" mA
+\\iota
+endsnippet
+
+snippet @k "Kappa" mA
+\\kappa
+endsnippet
+
+snippet @l "Lambda" mA
+\\lambda
+endsnippet
+
+snippet @m "Mu" mA
+\\mu
+endsnippet
+
+snippet @n "Nu" mA
+\\nu
+endsnippet
+
+snippet @x "Xi" mA
+\\xi
+endsnippet
+
+# Omicron 没有独立的标准 LaTeX 命令，直接使用拉丁字母 o。
+
+snippet @p "Pi" mA
+\\pi
+endsnippet
+
+snippet @r "Rho" mA
+\\rho
+endsnippet
+
+snippet @s "Sigma" mA
+\\sigma
+endsnippet
+
+snippet @ta "Tau" mA
+\\tau
+endsnippet
+
+snippet @u "Upsilon" mA
+\\upsilon
+endsnippet
+
+snippet @f "Phi" mA
+\\phi
+endsnippet
+
+snippet @c "Chi" mA
+\\chi
+endsnippet
+
+snippet @y "Psi" mA
+\\psi
+endsnippet
+
+snippet @o "Omega" mA
+\\omega
+endsnippet
+
+# 15.2 大写字母（按希腊字母表排列）
+
+snippet @A "Alpha uppercase" mA
+A
+endsnippet
+
+snippet @B "Beta uppercase" mA
+B
+endsnippet
+
+snippet @G "Gamma uppercase" mA
+\\Gamma
+endsnippet
+
+snippet @D "Delta uppercase" mA
+\\Delta
+endsnippet
+
+snippet @E "Epsilon uppercase" mA
+E
+endsnippet
+
+snippet @Z "Zeta uppercase" mA
+Z
+endsnippet
+
+snippet @H "Eta uppercase" mA
+H
+endsnippet
+
+snippet @Th "Theta uppercase" mA
+\\Theta
+endsnippet
+
+snippet @I "Iota uppercase" mA
+I
+endsnippet
+
+snippet @K "Kappa uppercase" mA
+K
+endsnippet
+
+snippet @L "Lambda uppercase" mA
+\\Lambda
+endsnippet
+
+snippet @M "Mu uppercase" mA
+M
+endsnippet
+
+snippet @N "Nu uppercase" mA
+N
+endsnippet
+
+snippet @X "Xi uppercase" mA
+\\Xi
+endsnippet
+
+# Omicron 没有独立的标准 LaTeX 命令，直接使用拉丁字母 O。
+
+snippet @P "Pi uppercase" mA
+\\Pi
+endsnippet
+
+snippet @R "Rho uppercase" mA
+P
+endsnippet
+
+snippet @S "Sigma uppercase" mA
+\\Sigma
+endsnippet
+
+snippet @Ta "Tau uppercase" mA
+T
+endsnippet
+
+snippet @U "Upsilon uppercase" mA
+\\Upsilon
+endsnippet
+
+snippet @F "Phi uppercase" mA
+\\Phi
+endsnippet
+
+snippet @C "Chi uppercase" mA
+X
+endsnippet
+
+snippet @Y "Psi uppercase" mA
+\\Psi
+endsnippet
+
+snippet @O "Omega uppercase" mA
+\\Omega
+endsnippet
+
+# 15.3 变体字母：统一使用 @var + 字母缩写
+
+snippet @vare "Epsilon variant" mA
+\\varepsilon
+endsnippet
+
+snippet @varth "Theta variant" mA
+\\vartheta
+endsnippet
+
+snippet @vark "Kappa variant" mA
+\\varkappa
+endsnippet
+
+snippet @varpi "Pi variant" mA
+\\varpi
+endsnippet
+
+snippet @varr "Rho variant" mA
+\\varrho
+endsnippet
+
+snippet @vars "Sigma variant" mA
+\\varsigma
+endsnippet
+
+snippet @varphi "Phi variant" mA
+\\varphi
+endsnippet
+
+#十六 数学字体与特殊字母
+
+snippet bf "Bold font" mA
+\\mathbf{${1}}
+endsnippet
+
+snippet rm "Roman font" mA
+\\mathrm{${1}}${2}
+endsnippet
+
+snippet cal "Calligraphic font" mA
+\\mathcal{${1}}${2}
+endsnippet
+
+snippet LL "Script L" mA
+\\mathcal{L}
+endsnippet
+
+snippet HH "Script H" mA
+\\mathcal{H}
+endsnippet
+
+snippet FF "Fourier transform" mA
+\\mathscr{F}
+endsnippet
+
+snippet TT "Topology" mA
+\\mathcal{T}
+endsnippet
+
+#十七 下标
+
+snippet _ "Subscript" m
+_{${1}}${2}
+endsnippet
+
+snippet `([A-Za-z])(\d)` "Auto letter subscript" mA
+``rv = m[1]``_{``rv = m[2]``${1}}$0
+endsnippet
+
+snippet `\\hat\{([A-Za-z])\}(\d)` mA
+\\hat{``rv = m[1]``}_{``rv = m[2]``${1}}$0
+endsnippet
+
+snippet `\\boldsymbol\{([A-Za-z])\}(\d)` mA
+\\boldsymbol{``rv = m[1]``}_{``rv = m[2]``${1}}$0
+endsnippet
+
+snippet `\\mathbf\{([A-Za-z])\}(\d)` mA
+\\mathbf{``rv = m[1]``}_{``rv = m[2]``${1}}$0
+endsnippet
+
+#十八 公式内文字
+
+snippet `\\text(?![a-zA-Z])` mA
+\\text{${1}}${2}
+endsnippet
+
+snippet text "Text quote" iAm
+\\text{${1}}${2}
+endsnippet
+
+#十九 重音
+
+snippet hat "Hat" mA
+\\hat{${1}}${2}
+endsnippet
+
+snippet bar "Bar" mA
+\\bar{${1}}${2}
+endsnippet
+
+snippet dot "Dot" mA
+\\dot{${1}}${2}
+endsnippet
+
+snippet ddot "Double dot" mA
+\\ddot{${1}}${2}
+endsnippet
+
+snippet tilde "Tilde" mA
+\\tilde{${1}}${2}
+endsnippet
+
+snippet und "Underline" mA
+\\underline{${1}}${2}
+endsnippet
+
+snippet `([a-zA-Z])hat` mA
+\\hat{``rv = m[1]``}
+endsnippet
+
+snippet `([A-Za-ce-gi-z])bar` mA
+\\bar{``rv = m[1]``}
+endsnippet
+
+snippet `([a-zA-Z])dot` mA
+\\dot{``rv = m[1]``}
+endsnippet
+
+snippet `([a-zA-Z])ddot` mA
+\\ddot{``rv = m[1]``}
+endsnippet
+
+snippet `([a-zA-Z])tilde` mA
+\\tilde{``rv = m[1]``}
+endsnippet
+
+snippet `([a-zA-Z])und` mA
+\\underline{``rv = m[1]``}
+endsnippet
+
+snippet `\\(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega) hat` mA
+\\hat{\\``rv = m[1]``}
+endsnippet
+
+snippet `\\(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega) bar` mA
+\\bar{\\``rv = m[1]``}
+endsnippet
+
+snippet `\\(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega) dot` mA
+\\dot{\\``rv = m[1]``}
+endsnippet
+
+snippet `\\(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega) ddot` mA
+\\ddot{\\``rv = m[1]``}
+endsnippet
+
+snippet `\\(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega) tilde` mA
+\\tilde{\\``rv = m[1]``}
+endsnippet
+
+snippet `\\(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega) und` mA
+\\underline{\\``rv = m[1]``}
+endsnippet
+
+#二十 共轭与复数
+
+snippet conj "Conjugate" mA
+^{*}
+endsnippet
+
+snippet Re "Real part" mA
+\\mathrm{Re}
+endsnippet
+
+snippet Im "Imaginary part" mA
+\\mathrm{Im}
+endsnippet
+
+#二十一 向量
+
+snippet bm "Bold math" mA
+\\boldsymbol{${1}}${2}
+endsnippet
+
+snippet `([a-zA-Z])vec` "Auto bold vector" mA
+\\boldsymbol{``rv = m[1]``}
+endsnippet
+
+snippet `\\(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega) vec` mA
+\\boldsymbol{\\``rv = m[1]``}
+endsnippet
+
+snippet vec "Vector" mA
+\\overrightarrow{${1}}${2}
+endsnippet
+
+#二十二 矩阵与数组
+
+snippet det "Determinant" mA
+\\det(${1})${2}
+endsnippet
+
+snippet trace "Trace" mA
+\\mathrm{Tr}
+endsnippet
+
+snippet pmat "Parentheses matrix" mA
+\\begin{pmatrix}
+${1}
+\\end{pmatrix}
+endsnippet
+
+snippet bmat "Brackets matrix" mA
+\\begin{bmatrix}
+${1}
+\\end{bmatrix}
+endsnippet
+
+snippet Bmat "Braces matrix" mA
+\\begin{Bmatrix}
+${1}
+\\end{Bmatrix}
+endsnippet
+
+snippet vmat "Vertical bars matrix" mA
+\\begin{vmatrix}
+${1}
+\\end{vmatrix}
+endsnippet
+
+snippet Vmat "Double vertical bars matrix" mA
+\\begin{Vmatrix}
+${1}
+\\end{Vmatrix}
+endsnippet
+
+snippet matrix "Matrix" mA
+\\begin{matrix}
+${1}
+\\end{matrix}
+endsnippet
+
+snippet array "Array" mA
+\\begin{array}
+${1}
+\\end{array}
+endsnippet
+
+priority 100
+snippet `iden(\d)` "Identity matrix" mA
+\\begin{pmatrix}
+``
+const n = Number(m[1]);
+const slash = String.fromCharCode(92);
+const rows = Array.from({ length: n }, (_, row) =>
+    Array.from({ length: n }, (_, col) => row === col ? "1" : "0").join(" & ")
+);
+rv = rows.join(" " + slash.repeat(3) + "\n");
+``
+\\end{pmatrix}
+endsnippet
+
+#二十三 括号、范数与定界符
+
+snippet avg "Average" mA
+\\langle ${1} \\rangle ${2}
+endsnippet
+
+snippet norm "Norm" mA
+\\lvert ${1} \\rvert ${2}
+endsnippet
+
+snippet Norm "Double norm" mA
+\\lVert ${1} \\rVert ${2}
+endsnippet
+
+snippet ceil "Ceiling" mA
+\\lceil ${1} \\rceil ${2}
+endsnippet
+
+snippet floor "Floor" mA
+\\lfloor ${1} \\rfloor ${2}
+endsnippet
+
+snippet mod "Modulus" mA
+|${1}|${2}
+endsnippet
+
+snippet ( "Parentheses" mA
+(${1:${VISUAL}})${2}
+endsnippet
+
+snippet { "Braces" mA
+{${1:${VISUAL}}}${2}
+endsnippet
+
+snippet [ "Brackets" mA
+[${1:${VISUAL}}]${2}
+endsnippet
+
+snippet lr( "Left right parentheses" mA
+\\left( ${1} \\right) ${2}
+endsnippet
+
+snippet lr{ "Left right braces" mA
+\\left\\{ ${1} \\right\\} ${2}
+endsnippet
+
+snippet lr[ "Left right brackets" mA
+\\left[ ${1} \\right] ${2}
+endsnippet
+
+snippet lr| "Left right bars" mA
+\\left| ${1} \\right| ${2}
+endsnippet
+
+snippet lra "Left right angle" mA
+\\left< ${1} \\right> ${2}
+endsnippet
+
+#二十四 物理
+
+snippet kbt "k_B T" mA
+k_{B}T
+endsnippet
+
+snippet unit "Physical unit" m
+\\SI{${1}}{${2}}${3}
+endsnippet
+
+#二十五 量子力学
+
+snippet dag "Dagger" mA
+^{\\dagger}
+endsnippet
+
+snippet bra "Bra" m
+\\bra{${1}} ${2}
+endsnippet
+
+snippet ket "Ket" m
+\\ket{${1}} ${2}
+endsnippet
+
+snippet braket "Braket" m
+\\braket{${1}} ${2}
+endsnippet
+
+snippet brakets "Braket with states" m
+\\braket{ ${1} | ${2} } ${3}
+endsnippet
+
+snippet outer "Outer product" mA
+\\ket{${1:\\psi}} \\bra{${1:\\psi}} ${2}
+endsnippet
+
+#二十六 化学
+
+snippet ce "Chemical isotope" m
+\\ce{^{${2}}_{${3}}${1}}${4}
+endsnippet
+
+#二十七 选区包装
+
+snippet U "Underbrace" m
+\\underbrace{ ${VISUAL} }_{ ${1} }
+endsnippet
+
+snippet O "Overbrace" m
+\\overbrace{ ${VISUAL} }^{ ${1} }
+endsnippet
+
+snippet B "Below" m
+\\underset{ ${1} }{ ${VISUAL} }
+endsnippet
+
+snippet C "Cancel" m
+\\cancel{ ${VISUAL} }
+endsnippet
+
+snippet K "Cancel to" m
+\\cancelto{ ${1} }{ ${VISUAL} }
+endsnippet
+
+snippet S "Square root" m
+\\sqrt{ ${VISUAL} }
+endsnippet
+
+#二十八 通用正则改写
+
+snippet `(^| |\\\(|\\\[|\$)(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega)` "Add backslash before Greek letters" mA
+``rv = m[1]``\\``rv = m[2]``
+endsnippet
+
+snippet `(^| |\\\(|\\\[|\$)(parallel|perp|partial|nabla|hbar|dbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|times|simeq|approx)` "Add backslash before symbols" mA
+``rv = m[1]``\\``rv = m[2]``
+endsnippet
+
+snippet `\\(alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|varkappa|lambda|mu|nu|xi|pi|varpi|rho|varrho|sigma|varsigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega)([A-Za-z])` mA
+\\``rv = m[1]`` ``rv = m[2]``
+endsnippet
